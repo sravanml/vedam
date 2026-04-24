@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chamakam — All 11 Anuvakas | Sri Rudram</title>
+<meta name="description" content="Sri Rudram Chamakam — all 11 Anuvakas on one page, with Sanskrit in multiple Indic scripts and meanings in English, Hindi, Tamil, or Telugu." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=Jost:wght@300;400;500;600&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Noto+Serif+Tamil:wght@400;600&family=Noto+Serif+Telugu:wght@400;600&family=Noto+Serif+Kannada:wght@400;600&family=Noto+Serif+Malayalam:wght@400;600&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+<style>
+  body.script-devanagari .tx-sanskrit { font-family: 'Tiro Devanagari Sanskrit','Noto Serif Devanagari',serif; }
+  body.script-tamil      .tx-sanskrit { font-family: 'Noto Serif Tamil',serif; }
+  body.script-telugu     .tx-sanskrit { font-family: 'Noto Serif Telugu',serif; }
+  body.script-kannada    .tx-sanskrit { font-family: 'Noto Serif Kannada',serif; }
+  body.script-malayalam  .tx-sanskrit { font-family: 'Noto Serif Malayalam',serif; }
+  body.script-iast       .tx-sanskrit { font-family: 'Source Serif 4','Georgia',serif; font-style: italic; }
+  body.lang-hi .tx-meaning { font-family: 'Noto Serif Devanagari','Source Serif 4',serif; }
+  body.lang-ta .tx-meaning { font-family: 'Noto Serif Tamil','Source Serif 4',serif; }
+  body.lang-te .tx-meaning { font-family: 'Noto Serif Telugu','Source Serif 4',serif; }
+</style>
+</head>
+<body class="script-devanagari lang-en">
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <div class="nav-logo-icon">ॐ</div>
+        <div class="nav-logo-text">
+          Sri Rudram
+          <small>Namakam &amp; Chamakam</small>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="namakam.html">Namakam</a></li>
+        <li><a href="chamakam.html" class="active">Chamakam</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-eyebrow">Part II · The Requests</div>
+    <h1 class="page-hero-title">Chamakam <span style="color:var(--saffron-300);font-size:0.6em;vertical-align:middle;">· चमकम्</span></h1>
+    <p class="page-hero-sub">Eleven Anuvakas built around the refrain <em>cha me</em> — "and for me." After salutations come the requests: for food, strength, learning, dharma, progeny, prosperity, and liberation.</p>
+  </div>
+</section>
+
+<!-- LANGUAGE TOOLBAR -->
+<div class="lang-toolbar">
+  <div class="container">
+    <div class="lang-toolbar-inner">
+
+      <div class="lang-group">
+        <span class="lang-label">Script</span>
+        <div class="lang-pills" data-group="script">
+          <button class="lang-pill active" data-value="devanagari">देवनागरी</button>
+          <button class="lang-pill" data-value="tamil">தமிழ்</button>
+          <button class="lang-pill" data-value="telugu">తెలుగు</button>
+          <button class="lang-pill" data-value="kannada">ಕನ್ನಡ</button>
+          <button class="lang-pill" data-value="malayalam">മലയാളം</button>
+          <button class="lang-pill" data-value="iast">IAST</button>
+        </div>
+      </div>
+
+      <div class="lang-group">
+        <span class="lang-label">Meaning</span>
+        <div class="lang-pills saffron" data-group="lang">
+          <button class="lang-pill active" data-value="en">English</button>
+          <button class="lang-pill" data-value="hi">हिन्दी</button>
+          <button class="lang-pill" data-value="ta">தமிழ்</button>
+          <button class="lang-pill" data-value="te">తెలుగు</button>
+        </div>
+      </div>
+
+      <div class="toolbar-actions">
+        <button class="toolbar-btn" id="expandAll">Expand all</button>
+        <button class="toolbar-btn" id="collapseAll">Collapse all</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ACCORDION -->
+<section class="section" style="padding-top:0;">
+  <div class="container" style="max-width:960px;">
+
+    <div class="accordion-list">
+
+      <details class="accordion-row" id="anuvaka-1" open>
+        <summary class="accordion-summary">
+          <span class="acc-num">1</span>
+          <span class="acc-body">
+            <div class="acc-title">The Opening Prayer</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="वाजश्च मे">वाजश्च मे</div>
+            <div class="acc-desc">A request for essential well-being — nourishment, health, harmony, and the energy needed to walk the righteous path.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 1 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-2">
+        <summary class="accordion-summary">
+          <span class="acc-num">2</span>
+          <span class="acc-body">
+            <div class="acc-title">Qualities of Character</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="ज्यैष्ठ्यं च मे">ज्यैष्ठ्यं च मे</div>
+            <div class="acc-desc">Prayers for inner qualities — seniority, kingship, self-mastery, courage, and fortitude.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 2 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-3">
+        <summary class="accordion-summary">
+          <span class="acc-num">3</span>
+          <span class="acc-body">
+            <div class="acc-title">The Disciplines of Yajña</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="शं च मे मयश्च मे">शं च मे मयश्च मे</div>
+            <div class="acc-desc">Requests for everything required to sustain a life of sacrifice and right conduct.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 3 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-4">
+        <summary class="accordion-summary">
+          <span class="acc-num">4</span>
+          <span class="acc-body">
+            <div class="acc-title">Material Abundance</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="ऊर्क् च मे">ऊर्क् च मे</div>
+            <div class="acc-desc">A request for prosperity in every tangible form — grain, milk, shelter, and means to share.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 4 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-5">
+        <summary class="accordion-summary">
+          <span class="acc-num">5</span>
+          <span class="acc-body">
+            <div class="acc-title">Support and Companions</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="अंशुश्च मे">अंशुश्च मे</div>
+            <div class="acc-desc">Prayers for a complete social and spiritual life — family, friends, teachers, students.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 5 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-6">
+        <summary class="accordion-summary">
+          <span class="acc-num">6</span>
+          <span class="acc-body">
+            <div class="acc-title">Elements and Energies</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="पृथिवी च म">पृथिवी च म</div>
+            <div class="acc-desc">A request for the great elements — earth, sky, air, fire, rivers, oceans — to favour the devotee.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 6 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-7">
+        <summary class="accordion-summary">
+          <span class="acc-num">7</span>
+          <span class="acc-body">
+            <div class="acc-title">The Tools of Sacrifice</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="अश्मा च मे">अश्मा च मे</div>
+            <div class="acc-desc">Prayers for the implements of yajña to be pure and well-kept — so every offering may be complete.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 7 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-8">
+        <summary class="accordion-summary">
+          <span class="acc-num">8</span>
+          <span class="acc-body">
+            <div class="acc-title">The Treasures of Life</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="अग्निश्च मे">अग्निश्च मे</div>
+            <div class="acc-desc">Every divinity — fire, wind, sun, moon, devas — granting their appointed share of good.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 8 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-9">
+        <summary class="accordion-summary">
+          <span class="acc-num">9</span>
+          <span class="acc-body">
+            <div class="acc-title">Speech, Mind, Breath</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="इडा च मे">इडा च मे</div>
+            <div class="acc-desc">Prayers for the health of the inner faculties — mind, intellect, life-breath, voice, eye.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 9 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-10">
+        <summary class="accordion-summary">
+          <span class="acc-num">10</span>
+          <span class="acc-body">
+            <div class="acc-title">Prosperity and Harvest</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="कृषिश्च मे">कृषिश्च मे</div>
+            <div class="acc-desc">A request for the rewards of honest labour — harvest, cattle, weather, thriving household.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 10 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+      <details class="accordion-row" id="anuvaka-11">
+        <summary class="accordion-summary">
+          <span class="acc-num">11</span>
+          <span class="acc-body">
+            <div class="acc-title">The Sacred Numbers</div>
+            <div class="acc-sanskrit tx-sanskrit" data-deva="एका च मे">एका च मे</div>
+            <div class="acc-desc">An ascending litany of sacred numbers through which the cosmos is ordered — closing the hymn.</div>
+          </span>
+          <span class="acc-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <div class="accordion-content">
+          <div class="verse-placeholder">
+            <div class="verse-placeholder-icon">ॐ</div>
+            <strong>Anuvaka 11 — verses coming soon</strong>
+            <small>Sanskrit, transliteration, meaning, and word-by-word breakdown will be added here.</small>
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+    <div class="divider-ornamental">
+      <span class="divider-ornamental-icon">ॐ</span>
+    </div>
+
+    <div class="cta-banner">
+      <div class="eyebrow">Return</div>
+      <h3>Revisit the Namakam</h3>
+      <p>Traditionally, Namakam and Chamakam are recited together. Together they form the complete Sri Rudram.</p>
+      <a class="btn btn-accent btn-lg" href="namakam.html">Back to Namakam →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">Sri Rudram<span> ·</span> <span>Namakam &amp; Chamakam</span></div>
+        <p class="footer-tag">A respectful digital companion for students of the Vedas — presenting Sri Rudram with clarity, context, and care.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="namakam.html">Namakam</a></li>
+          <li><a href="chamakam.html">Chamakam</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Jump to</h4>
+        <ul>
+          <li><a href="namakam.html#anuvaka-1">Namakam · Anuvaka 1</a></li>
+          <li><a href="chamakam.html#anuvaka-1">Chamakam · Anuvaka 1</a></li>
+          <li><a href="about.html">About Sri Rudram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div><span class="footer-om">ॐ</span> &nbsp; Sri Rudram · Interactive Sanskrit Guide</div>
+      <div>Krishna Yajurveda · Taittirīya Saṃhitā 4.5 &amp; 4.7</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@indic-transliteration/sanscript@1/dist/sanscript.min.js" defer></script>
+<script src="assets/content-chamakam.js" defer></script>
+<script src="assets/app.js" defer></script>
+
+</body>
+</html>
